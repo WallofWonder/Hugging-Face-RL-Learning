@@ -10,7 +10,8 @@ out
 gen
 ### Codex template
 .codex
-
+### vscode
+.vscode
 ### uv
 .venv
 
